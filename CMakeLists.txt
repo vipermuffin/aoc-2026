@@ -21,3 +21,4 @@ add_subdirectory("${PROJECT_SOURCE_DIR}/lib/gtest" ./gtest)
 enable_testing()
 
 # Days: add_subdirectory(DayNN) lines are appended below by Tools/GenerateDayMac.sh
+add_subdirectory("${PROJECT_SOURCE_DIR}/Day01/")
