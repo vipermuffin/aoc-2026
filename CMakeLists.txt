@@ -8,7 +8,7 @@ if(NOT _aoc_multi_config AND NOT CMAKE_BUILD_TYPE)
 endif()
 
 # define variables and project name
-set (YEAR_PREFIX 20xx) # set to this repo's year, e.g. 2026
+set (YEAR_PREFIX 2026)
 set (NAMESPACE "Aoc${YEAR_PREFIX}")
 set (PROJECT_NAME "${YEAR_PREFIX}_AoC_VM")
 set (CMAKE_CXX_STANDARD 20)
