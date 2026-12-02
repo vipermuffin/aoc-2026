@@ -1,0 +1,12 @@
+# Puzzle inputs and downloaded text (inputs must not be committed)
+Day*/Day*.txt
+Day*/*.md
+Day*/bootstrap/
+
+# Build output and IDE projects
+build*/
+xcode/
+Day*/xcode/
+
+.DS_Store
+secrets.py
